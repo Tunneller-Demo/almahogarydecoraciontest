@@ -31,8 +31,12 @@ Lo que le cuesta el Producto a la tienda. Solo lo ve y lo fija el Admin.
 _Avoid_: Precio real, precio de compra
 
 **Etiqueta**:
-Palabra clave que agrupa Productos del mismo tipo (banco, cama, clóset…) para encontrarlos.
+Palabra clave que agrupa Productos del mismo tipo (banco, cama, clóset…) para encontrarlos. Cada Producto lleva una o más; cualquiera del Personal puede crear una nueva y el Admin las renombra, fusiona o borra.
 _Avoid_: Tag, categoría
+
+**Producto borrado**:
+Producto que el Admin retira del inventario; deja de aparecer en búsquedas y en Ventas nuevas, se conserva para las Ventas pasadas y el Admin puede restaurarlo.
+_Avoid_: Producto eliminado, archivado, agotado
 
 **Descuento**:
 Rebaja sobre el Precio de un Producto que fija el Admin y que el Vendedor ve y aplica.
