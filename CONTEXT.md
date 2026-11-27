@@ -42,6 +42,10 @@ _Avoid_: Promoción, oferta
 Límite que fija el Admin hasta el cual el Vendedor puede negociar la rebaja de un Producto en una Venta; hay uno general de la tienda que cada Producto puede sobrescribir.
 _Avoid_: Tope, margen de negociación
 
+**Rebaja negociada**:
+Rebaja extra que el Vendedor acuerda con el cliente en una Venta, por línea o sobre el total, sumada al Descuento y sin pasar el Descuento máximo de cada Producto.
+_Avoid_: Descuento extra, regateo
+
 ## Ventas
 
 **Venta**:
