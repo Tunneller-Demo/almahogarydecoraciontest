@@ -48,9 +48,13 @@ _Avoid_: Tope, margen de negociación
 Operación en la que el Personal vende uno o más Productos a un cliente, con datos del cliente opcionales.
 _Avoid_: Pedido, transacción, orden
 
-**Factura**:
-Comprobante digital interno de una Venta, no fiscal (no es la factura electrónica de Hacienda); enviarla al cliente por WhatsApp o correo es opcional y por defecto no se envía.
-_Avoid_: Ticket, recibo
+**Comprobante**:
+Documento digital interno y no fiscal de una Venta, con número correlativo propio; no sustituye al tiquete o la factura electrónica de Hacienda, que se sigue emitiendo aparte. Enviarlo al cliente por WhatsApp o correo es opcional y por defecto no se envía; el de una Venta anulada sale marcado como anulado y no se envía.
+_Avoid_: Factura, ticket, recibo
+
+**Datos de la tienda**:
+Nombre, cédula, dirección, teléfono y correo de la tienda que encabezan cada Comprobante; los mantiene el Admin.
+_Avoid_: Datos fiscales, perfil de la empresa
 
 **Forma de pago**:
 Cómo pagó el cliente una Venta: efectivo, tarjeta, SINPE Móvil o transferencia.
