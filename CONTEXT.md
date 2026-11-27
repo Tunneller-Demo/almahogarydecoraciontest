@@ -1,0 +1,61 @@
+# Alma Hogar y Decoración
+
+Herramienta interna del personal de una tienda de muebles y decoración en Costa Rica para llevar el inventario y registrar las ventas. No hay catálogo para clientes.
+
+## Personal
+
+**Personal**:
+Persona de la tienda con acceso a la herramienta. Solo el Personal la usa.
+_Avoid_: Usuario, staff, empleado
+
+**Admin**:
+Rol del Personal que fija el Coste, el Descuento y el Descuento máximo de cada Producto.
+_Avoid_: Administrador, dueño, superusuario
+
+**Vendedor**:
+Rol del Personal que da de alta Productos y registra Ventas; ve el Precio y los Descuentos, nunca el Coste.
+_Avoid_: Cajero, dependiente
+
+## Inventario
+
+**Producto**:
+Mueble o artículo de decoración del inventario, con fotos, nombre, Precio, Etiquetas y stock.
+_Avoid_: Artículo, ítem, mueble (como término genérico)
+
+**Precio**:
+Lo que paga el cliente por un Producto antes de cualquier Descuento.
+_Avoid_: Precio final, PVP
+
+**Coste**:
+Lo que le cuesta el Producto a la tienda. Solo lo ve y lo fija el Admin.
+_Avoid_: Precio real, precio de compra
+
+**Etiqueta**:
+Palabra clave que agrupa Productos del mismo tipo (banco, cama, clóset…) para encontrarlos.
+_Avoid_: Tag, categoría
+
+**Descuento**:
+Rebaja sobre el Precio de un Producto que fija el Admin y que el Vendedor ve y aplica.
+_Avoid_: Promoción, oferta
+
+**Descuento máximo**:
+Límite que fija el Admin hasta el cual el Vendedor puede negociar la rebaja de un Producto en una Venta; hay uno general de la tienda que cada Producto puede sobrescribir.
+_Avoid_: Tope, margen de negociación
+
+## Ventas
+
+**Venta**:
+Operación en la que el Personal vende uno o más Productos a un cliente, con datos del cliente opcionales.
+_Avoid_: Pedido, transacción, orden
+
+**Factura**:
+Comprobante digital interno de una Venta, no fiscal (no es la factura electrónica de Hacienda); enviarla al cliente por WhatsApp o correo es opcional y por defecto no se envía.
+_Avoid_: Ticket, recibo
+
+**Forma de pago**:
+Cómo pagó el cliente una Venta: efectivo, tarjeta, SINPE Móvil o transferencia.
+_Avoid_: Método de cobro
+
+**Venta anulada**:
+Venta que el Admin deja sin efecto; se conserva marcada y su stock vuelve al inventario.
+_Avoid_: Venta borrada, devolución
